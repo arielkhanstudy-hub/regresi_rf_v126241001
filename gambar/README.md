@@ -1,0 +1,1 @@
+Simpan lima visual wajib: 01_wilayah_kajian.png, 02_sebaran_agbd.png, 03_scatter_obs_vs_pred.png, 04_feature_importance.png, 05_peta_prediksi_agbd.png. Tambahkan judul, label, legenda, dan satuan.\n

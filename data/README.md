@@ -1,0 +1,1 @@
+Simpan data masukan di sini hanya jika diizinkan. Hindari commit data privat/berlisensi terbatas dan file besar.\n

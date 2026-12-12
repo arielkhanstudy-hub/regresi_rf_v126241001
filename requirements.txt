@@ -1,0 +1,1 @@
+earthengine-api\ngeemap\nxee\nxarray\ndask\npandas\nnumpy\nscikit-learn\nscipy\nmatplotlib\nrioxarray\nshapely\njoblib\n

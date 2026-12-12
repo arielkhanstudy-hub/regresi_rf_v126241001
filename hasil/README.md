@@ -1,0 +1,1 @@
+Folder lokal untuk tabel metrik, raster prediksi, dan keluaran pemrosesan.\n

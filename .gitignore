@@ -1,0 +1,1 @@
+__pycache__/\n*.py[cod]\n.ipynb_checkpoints/\n.env\n*.pkl\n*.joblib\ndata/*\n!data/README.md\nhasil/*\n!hasil/README.md\n.DS_Store\nThumbs.db\n
