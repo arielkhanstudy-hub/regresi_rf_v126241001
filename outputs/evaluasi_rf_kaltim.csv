@@ -1,0 +1,3 @@
+Subset,R2,RMSE_Mg_ha
+Train,0.9651,23.51
+Test,0.7451,64.01
